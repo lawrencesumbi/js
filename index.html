@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Conditional Statements</title>
+</head>
+<body>
+  <h2>JavaScript Conditional Statements</h2>
+
+  <script>
+    // 1. If Statement
+    let age = prompt("Enter age of a person:");
+    age = parseInt(age);
+
+    if (age >= 18) {
+        document.write("<p>You are an adult.</p>");
+    } else {
+        document.write("<p>You are not an adult yet.</p>");
+    }
+
+    // 2. If...Else Statement
+    let number = prompt("Enter number:");
+    number = parseInt(number);
+
+    if (number % 2 === 0) {
+        document.write("<p>The number is even.</p>");
+    } else {
+        document.write("<p>The number is odd.</p>");
+    }
+
+    // 3. Nested If Statement
+    let score = prompt("Enter score of a student:");
+    score = parseInt(score);
+
+    if (score >= 90) {
+        document.write("<p>Excellent</p>");
+    } else {
+        if (score >= 80) {
+            document.write("<p>Good</p>");
+        } else {
+            if (score >= 70) {
+                document.write("<p>Fair</p>");
+            } else {
+                document.write("<p>Failed</p>");
+            }
+        }
+    }
+  </script>
+</body>
+</html>
